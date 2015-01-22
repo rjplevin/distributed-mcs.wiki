@@ -1,7 +1,7 @@
 ## Software Requirements
 ## Model setup
-### GTAP/GEMPACK
-### Compiling GCAM
+### [GTAP/GEMPACK](gtap-gempack)
+### [Compiling GCAM](compiling-gcam)
 
 ## Core-MCS
 This package provides features common to all customized packages based on the framework, such as handling of configuration files, logging, command-line parsing, Latin Hypercube sampling, running Monte Carlo simulations on Linux cluster, and so on.
