@@ -1,4 +1,4 @@
-This wiki will augment the (to be posted!) PDF documentation files. Pages will be provided for the core [distributed-mcs framework] Python package (core-mcs) and all derivative packages.
+This wiki will augment the (to be posted!) PDF documentation files. Pages will be provided for the core [distributed-mcs framework](distributed-mcs-framework) Python package (core-mcs) and all derivative packages.
 
 # Distributed-MCS Framework
 ## Software Requirements
