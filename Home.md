@@ -1,12 +1,11 @@
 This wiki will augment the (to be posted!) PDF documentation files. Pages will be provided for the core distributed-mcs Python package (core-mcs) and all derivative packages.
 
-# Getting Started
+# Distributed-MCS Framework
 ## Software Requirements
 ## Model setup
 ### GTAP/GEMPACK
 ### Compiling GCAM
 
-# Distributed-MCS Framework
 ## Core-MCS
 This package provides features common to all customized packages based on the framework, such as handling of configuration files, logging, command-line parsing, Latin Hypercube sampling, running Monte Carlo simulations on Linux cluster, and so on.
 
